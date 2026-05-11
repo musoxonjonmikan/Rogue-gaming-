@@ -1,0 +1,23 @@
+services:
+  - type: worker
+    name: roguegamingbot
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_ID
+        value: "5523761749"
+      - key: CHANNEL_1
+        value: "@roguegamingg"
+      - key: CHANNEL_2
+        value: "@roguekonkurs"
+      - key: REWARD_CHANNEL_ID
+        value: "-1003938586332"
+      - key: BOT_USERNAME
+        value: "roguegamingbot"
+    disk:
+      name: botdata
+      mountPath: /data
+      sizeGB: 1
